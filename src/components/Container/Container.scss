@@ -1,0 +1,18 @@
+.container-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  &__item {
+    flex: 0 0 calc(33.333% - 13.333px);
+    aspect-ratio: 1 / 1;
+    box-sizing: border-box;
+  }
+}

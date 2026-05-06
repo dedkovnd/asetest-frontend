@@ -1,0 +1,15 @@
+.text-dictation {
+  &__content {
+    margin-bottom: 30px;
+  }
+
+  &__text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    font-family: 'Georgia', serif;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+}

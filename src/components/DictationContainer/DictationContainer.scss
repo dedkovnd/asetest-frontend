@@ -1,0 +1,55 @@
+.dictation-container {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+  }
+
+  &__timer {
+    font-size: 24px;
+    font-weight: bold;
+    color: #667eea;
+    font-family: monospace;
+  }
+
+  &__button {
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #5a67d8;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+  &__content {
+    margin-top: 20px;
+  }
+
+  &__placeholder {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+    font-size: 18px;
+  }
+}

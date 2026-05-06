@@ -1,0 +1,92 @@
+.question-tooltip {
+  position: relative;
+  display: inline-block;
+  margin: 0 2px;
+
+  &__trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    border: 2px solid #667eea;
+    border-radius: 4px;
+    background: white;
+    color: #667eea;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    padding: 0 4px;
+
+    &:hover {
+      background: #667eea;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    &.answered {
+      background: #f0f0f0;
+      border-color: #48bb78;
+      color: #333;
+    }
+  }
+
+  &__content {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    min-width: 150px;
+    z-index: 1000;
+    white-space: nowrap;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 5px;
+      border-style: solid;
+      border-color: white transparent transparent transparent;
+    }
+  }
+
+  &__title {
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  &__options {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  &__option {
+    padding: 6px 12px;
+    border: 1px solid #667eea;
+    background: white;
+    color: #667eea;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #667eea;
+      color: white;
+      transform: scale(1.05);
+    }
+  }
+}

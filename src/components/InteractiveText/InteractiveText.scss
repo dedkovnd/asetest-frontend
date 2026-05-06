@@ -1,0 +1,15 @@
+.interactive-text {
+  &__content {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    font-family: 'Georgia', serif;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  &__text {
+    display: inline;
+  }
+}
